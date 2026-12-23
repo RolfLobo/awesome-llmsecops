@@ -279,6 +279,7 @@ LLMSecOps is a new discipline integrating cybersecurity throughout the entire li
 - [Opacus](https://github.com/pytorch/opacus) - PyTorch library training deep learning models with formal Differential Privacy (DP-SGD) guarantees.
 - [OpenDP](https://github.com/opendp/opendp) - Open-source suite of statistical algorithms implementing mathematically proven differential privacy.
 - [Presidio](https://github.com/microsoft/presidio) - Microsoft SDK for context-aware PII detection, redaction, and anonymization in unstructured text.
+- [swapback](https://github.com/rmpmrepo1278/swapback) - Local PII proxy for LLM agents: named values become placeholders, restored in replies, blocked if one slips through.
 - [TensorFlow Privacy](https://github.com/tensorflow/privacy) - TensorFlow library implementing differentially private optimizers for private model training.
 - [The Secret Sharer: Unintended Memorization](https://arxiv.org/abs/1802.08232) - Empirical methodology for measuring unintended secret memorization in neural networks.
 
